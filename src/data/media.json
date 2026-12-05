@@ -4217,5 +4217,230 @@
   "author": "阿德里安",
   "platform": "小红书",
   "href": "https://www.xiaohongshu.com/explore/6b116cb9000000000e0006ae?xsec_token=AB7XAq8TgyFlAbXhvJcg6bn1H3gFyfGRr6gy-hE1qqa_A=&xsec_source=pc_search"
+ },
+ "x:2128878805460861069": {
+  "images": [
+   {
+    "src": "/media/x-2128878805460861069-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@TheHumanoidHub",
+  "platform": "X",
+  "href": "https://x.com/TheHumanoidHub/status/2128878805460861069"
+ },
+ "x:2128909025412890996": {
+  "images": [
+   {
+    "src": "/media/x-2128909025412890996-0.webp",
+    "w": 1000,
+    "h": 408,
+    "video": true
+   }
+  ],
+  "author": "@psdnai",
+  "platform": "X",
+  "href": "https://x.com/psdnai/status/2128909025412890996"
+ },
+ "x:2128752940928434488": {
+  "images": [
+   {
+    "src": "/media/x-2128752940928434488-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   },
+   {
+    "src": "/media/x-2128752940928434488-1.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@ModelScope2022",
+  "platform": "X",
+  "href": "https://x.com/ModelScope2022/status/2128752940928434488"
+ },
+ "x:2128921091112423870": {
+  "images": [
+   {
+    "src": "/media/x-2128921091112423870-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@ZhiyuanZhang_",
+  "platform": "X",
+  "href": "https://x.com/ZhiyuanZhang_/status/2128921091112423870"
+ },
+ "x:2128899884032155882": {
+  "images": [
+   {
+    "src": "/media/x-2128899884032155882-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@GalbotRobotics",
+  "platform": "X",
+  "href": "https://x.com/GalbotRobotics/status/2128899884032155882"
+ },
+ "x:2128306991055634872": {
+  "images": [
+   {
+    "src": "/media/x-2128306991055634872-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@gavin_phChan",
+  "platform": "X",
+  "href": "https://x.com/gavin_phChan/status/2128306991055634872"
+ },
+ "x:2128887653814649089": {
+  "images": [
+   {
+    "src": "/media/x-2128887653814649089-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@roboindexio",
+  "platform": "X",
+  "href": "https://x.com/roboindexio/status/2128887653814649089"
+ },
+ "x:2128864676528480560": {
+  "images": [
+   {
+    "src": "/media/x-2128864676528480560-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@bernsteinres",
+  "platform": "X",
+  "href": "https://x.com/bernsteinres/status/2128864676528480560"
+ },
+ "x:2125303444722372756": {
+  "images": [
+   {
+    "src": "/media/x-2125303444722372756-0.webp",
+    "w": 1000,
+    "h": 998,
+    "video": false
+   }
+  ],
+  "author": "@tesla_uk",
+  "platform": "X",
+  "href": "https://x.com/tesla_uk/status/2125303444722372756"
+ },
+ "arxiv:2612.06090": {
+  "images": [
+   {
+    "src": "/media/arxiv-2612.06090.webp",
+    "w": 1000,
+    "h": 655
+   }
+  ],
+  "author": "Ma, Haoxiang 等",
+  "platform": "arXiv",
+  "href": "https://arxiv.org/abs/2612.06090",
+  "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+  "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "caption": "论文首图"
+ },
+ "arxiv:2612.05631": {
+  "images": [
+   {
+    "src": "/media/arxiv-2612.05631.webp",
+    "w": 1000,
+    "h": 430
+   }
+  ],
+  "author": "Xu, Shengqi 等",
+  "platform": "arXiv",
+  "href": "https://arxiv.org/abs/2612.05631",
+  "title": "GuidedVTLA: Where Proactive Tactile Guidance Meets Reactive Tactile Refinement",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "caption": "论文首图"
+ },
+ "xhs:6b12329a0000000004037800": {
+  "images": [
+   {
+    "src": "/media/xhs-6b12329a0000000004037800.webp",
+    "w": 1000,
+    "h": 538
+   }
+  ],
+  "author": "曾雄",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b12329a0000000004037800?xsec_token=ABQwEIixUbtMcjVQdmdyVhbfeoIfRnYOdWgVA7AExEuPA=&xsec_source=pc_search"
+ },
+ "xhs:6b10e25f000000001600b15b": {
+  "images": [
+   {
+    "src": "/media/xhs-6b10e25f000000001600b15b.webp",
+    "w": 1000,
+    "h": 750
+   }
+  ],
+  "author": "三本书 sanbens",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b10e25f000000001600b15b?xsec_token=ABiT-ItbGDB5MeQpIHXrGifZ5d2Z9Z2WFgPyYtp-2cE7Y=&xsec_source=pc_search"
+ },
+ "xhs:6b125ec80000000028022d4c": {
+  "images": [
+   {
+    "src": "/media/xhs-6b125ec80000000028022d4c.webp",
+    "w": 1000,
+    "h": 1336
+   }
+  ],
+  "author": "创业来真格",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b125ec80000000028022d4c?xsec_token=ABQwEIixUbtMcjVQdmdyVhbayjh_tJ_a4lN-knbYEBxMc=&xsec_source=pc_search"
+ },
+ "xhs:6b12722b000000002903f90e": {
+  "images": [
+   {
+    "src": "/media/xhs-6b12722b000000002903f90e.webp",
+    "w": 1000,
+    "h": 1333
+   }
+  ],
+  "author": "RoboLearn",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b12722b000000002903f90e?xsec_token=ABQwEIixUbtMcjVQdmdyVhbeoy9hhM-n4LliFPpGcsgxM=&xsec_source=pc_search"
+ },
+ "xhs:6b122d37000000001201ff43": {
+  "images": [
+   {
+    "src": "/media/xhs-6b122d37000000001201ff43.webp",
+    "w": 1000,
+    "h": 1333
+   }
+  ],
+  "author": "小杰学长-具身智能",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b122d37000000001201ff43?xsec_token=ABQwEIixUbtMcjVQdmdyVhbW5N_-ACblhgdlYILTtg6WA=&xsec_source=pc_search"
+ },
+ "xhs:6b125340000000000901d1e1": {
+  "images": [
+   {
+    "src": "/media/xhs-6b125340000000000901d1e1.webp",
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "author": "原极",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b125340000000000901d1e1?xsec_token=ABQwEIixUbtMcjVQdmdyVhbfXt_AV96D1d1BbNsJFwLGI=&xsec_source=pc_search"
  }
 }
