@@ -4596,5 +4596,255 @@
   "platform": "小红书",
   "href": "https://www.xiaohongshu.com/explore/6b139444000000000902d6c4?xsec_token=ABTsT8e79Bmk3uPPu__WDbJZqwoRGfT8-t2f_udsJCWVc=&xsec_source=pc_search",
   "note": "视频"
+ },
+ "x:2130086654962712755": {
+  "images": [
+   {
+    "src": "/media/x-2130086654962712755-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@ChanghaoWang78",
+  "platform": "X",
+  "href": "https://x.com/ChanghaoWang78/status/2130086654962712755"
+ },
+ "x:2129919781729878207": {
+  "images": [
+   {
+    "src": "/media/x-2129919781729878207-0.webp",
+    "w": 1000,
+    "h": 400,
+    "video": false
+   }
+  ],
+  "author": "@RobotDollLab",
+  "platform": "X",
+  "href": "https://x.com/RobotDollLab/status/2129919781729878207"
+ },
+ "x:2129968746865521130": {
+  "images": [
+   {
+    "src": "/media/x-2129968746865521130-0.webp",
+    "w": 1000,
+    "h": 400,
+    "video": false
+   }
+  ],
+  "author": "@ShuoYangAIR",
+  "platform": "X",
+  "href": "https://x.com/ShuoYangAIR/status/2129968746865521130"
+ },
+ "x:2129981498837324268": {
+  "images": [
+   {
+    "src": "/media/x-2129981498837324268-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@YunzhuLiYZ",
+  "platform": "X",
+  "href": "https://x.com/YunzhuLiYZ/status/2129981498837324268"
+ },
+ "x:2129908802824626355": {
+  "images": [
+   {
+    "src": "/media/x-2129908802824626355-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@ctorobotics",
+  "platform": "X",
+  "href": "https://x.com/ctorobotics/status/2129908802824626355"
+ },
+ "x:2129932457927712959": {
+  "images": [
+   {
+    "src": "/media/x-2129932457927712959-0.webp",
+    "w": 1000,
+    "h": 1000,
+    "video": false
+   },
+   {
+    "src": "/media/x-2129932457927712959-1.webp",
+    "w": 1000,
+    "h": 1000,
+    "video": false
+   }
+  ],
+  "author": "@huajian_zeng",
+  "platform": "X",
+  "href": "https://x.com/huajian_zeng/status/2129932457927712959"
+ },
+ "x:2130008998820622593": {
+  "images": [
+   {
+    "src": "/media/x-2130008998820622593-0.webp",
+    "w": 1000,
+    "h": 668,
+    "video": false
+   }
+  ],
+  "author": "@humanoidsdaily",
+  "platform": "X",
+  "href": "https://x.com/humanoidsdaily/status/2130008998820622593"
+ },
+ "x:2130058056604000358": {
+  "images": [
+   {
+    "src": "/media/x-2130058056604000358-0.webp",
+    "w": 675,
+    "h": 1200,
+    "video": true
+   }
+  ],
+  "author": "@theneurondaily",
+  "platform": "X",
+  "href": "https://x.com/theneurondaily/status/2130058056604000358"
+ },
+ "x:2130002113879241171": {
+  "images": [
+   {
+    "src": "/media/x-2130002113879241171-0.webp",
+    "w": 1000,
+    "h": 473,
+    "video": false
+   }
+  ],
+  "author": "@yu_mingrui",
+  "platform": "X",
+  "href": "https://x.com/yu_mingrui/status/2130002113879241171"
+ },
+ "arxiv:2612.07365": {
+  "images": [
+   {
+    "src": "/media/arxiv-2612.07365.webp",
+    "w": 1000,
+    "h": 597
+   }
+  ],
+  "author": "Lv, Weijin 等",
+  "platform": "arXiv",
+  "href": "https://arxiv.org/abs/2612.07365",
+  "title": "MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction",
+  "license": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "caption": "论文首图"
+ },
+ "xhs:6b16f25f000000001201fa93": {
+  "images": [
+   {
+    "src": "/media/xhs-6b16f25f000000001201fa93.webp",
+    "w": 1000,
+    "h": 473
+   }
+  ],
+  "author": "Mingrui",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b16f25f000000001201fa93?xsec_token=ABMIuiH_LI8NW3gQqOsGhvMz_F9Buosy4ZKQI8foYCa_0=&xsec_source=pc_search",
+  "note": "视频"
+ },
+ "xhs:6b16849b000000001203b35e": {
+  "images": [
+   {
+    "src": "/media/xhs-6b16849b000000001203b35e.webp",
+    "w": 1000,
+    "h": 750
+   }
+  ],
+  "author": "淡解",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b16849b000000001203b35e?xsec_token=ABMIuiH_LI8NW3gQqOsGhvM3BL2cqlTv6wYm29fwMs5-o=&xsec_source=pc_search"
+ },
+ "xhs:6b16ee74000000000f02bf68": {
+  "images": [
+   {
+    "src": "/media/xhs-6b16ee74000000000f02bf68.webp",
+    "w": 1000,
+    "h": 1778
+   }
+  ],
+  "author": "好好睡886",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b16ee74000000000f02bf68?xsec_token=ABMIuiH_LI8NW3gQqOsGhvMzcDyC_r7cbimgD3EFm7EPY=&xsec_source=pc_search"
+ },
+ "xhs:6b165cb4000000000f0288bb": {
+  "images": [
+   {
+    "src": "/media/xhs-6b165cb4000000000f0288bb.webp",
+    "w": 1000,
+    "h": 675
+   }
+  ],
+  "author": "OrangeRangeAngeNge",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b165cb4000000000f0288bb?xsec_token=ABMIuiH_LI8NW3gQqOsGhvM4S0rQi-HGkU_GtO1TJ-iKM=&xsec_source=pc_search"
+ },
+ "xhs:6b167956000000001401bb71": {
+  "images": [
+   {
+    "src": "/media/xhs-6b167956000000001401bb71.webp",
+    "w": 1000,
+    "h": 1333
+   }
+  ],
+  "author": "RoboLearn",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b167956000000001401bb71?xsec_token=ABMIuiH_LI8NW3gQqOsGhvMzwJvG6Mewmc-8_wwGiYkgs=&xsec_source=pc_search"
+ },
+ "xhs:6b166eb80000000009019aae": {
+  "images": [
+   {
+    "src": "/media/xhs-6b166eb80000000009019aae.webp",
+    "w": 1000,
+    "h": 1333
+   }
+  ],
+  "author": "深圳舞肌科技有限公司",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b166eb80000000009019aae?xsec_token=ABMIuiH_LI8NW3gQqOsGhvM7IKgvUIuMC6d7ZBFMeoXAc=&xsec_source=pc_search",
+  "note": "视频"
+ },
+ "xhs:6b16d208000000000401d2fc": {
+  "images": [
+   {
+    "src": "/media/xhs-6b16d208000000000401d2fc.webp",
+    "w": 1000,
+    "h": 1333
+   }
+  ],
+  "author": "Optimus",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b16d208000000000401d2fc?xsec_token=ABMIuiH_LI8NW3gQqOsGhvM-xaGGhwLsrqPoEV4AAQNiA=&xsec_source=pc_search"
+ },
+ "xhs:6b162484000000002501c3f3": {
+  "images": [
+   {
+    "src": "/media/xhs-6b162484000000002501c3f3.webp",
+    "w": 1000,
+    "h": 1333
+   }
+  ],
+  "author": "ZWHAND灵巧手",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b162484000000002501c3f3?xsec_token=ABMIuiH_LI8NW3gQqOsGhvMx5hJo5Ka1NvZd0whI6sA2Q=&xsec_source=pc_search",
+  "note": "视频"
+ },
+ "xhs:6b165c1d0000000013006d80": {
+  "images": [
+   {
+    "src": "/media/xhs-6b165c1d0000000013006d80.webp",
+    "w": 1000,
+    "h": 1333
+   }
+  ],
+  "author": "灵巧智能DexRobot",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b165c1d0000000013006d80?xsec_token=ABMIuiH_LI8NW3gQqOsGhvM1dPSHAZa7DMLaeA3l4w8f4=&xsec_source=pc_search",
+  "note": "视频"
  }
 }
