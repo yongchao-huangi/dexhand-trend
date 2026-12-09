@@ -4846,5 +4846,322 @@
   "platform": "小红书",
   "href": "https://www.xiaohongshu.com/explore/6b165c1d0000000013006d80?xsec_token=ABMIuiH_LI8NW3gQqOsGhvM1dPSHAZa7DMLaeA3l4w8f4=&xsec_source=pc_search",
   "note": "视频"
+ },
+ "arxiv:2612.08389": {
+  "images": [
+   {
+    "src": "/media/arxiv-2612.08389.webp",
+    "w": 1000,
+    "h": 424
+   }
+  ],
+  "author": "Fang, Yusu 等",
+  "platform": "arXiv",
+  "href": "https://arxiv.org/abs/2612.08389",
+  "title": "BeyondContact: Function-Aware Retargeting of Human-Object Interactions to Humanoids and New Objects",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "caption": "论文首图"
+ },
+ "arxiv:2612.08583": {
+  "images": [
+   {
+    "src": "/media/arxiv-2612.08583.webp",
+    "w": 1000,
+    "h": 471
+   }
+  ],
+  "author": "Afnan, Sihat 等",
+  "platform": "arXiv",
+  "href": "https://arxiv.org/abs/2612.08583",
+  "title": "Who Moved the Robot? Humanoid Datasets Remember Their Operators",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "caption": "论文首图"
+ },
+ "arxiv:2612.08689": {
+  "images": [
+   {
+    "src": "/media/arxiv-2612.08689.webp",
+    "w": 414,
+    "h": 634
+   }
+  ],
+  "author": "Cai, Muhe 等",
+  "platform": "arXiv",
+  "href": "https://arxiv.org/abs/2612.08689",
+  "title": "SG2Dex: Transferring Gripper VLAs to Dexterous Hands via Selective Adaptation",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "caption": "论文首图"
+ },
+ "arxiv:2612.09138": {
+  "images": [
+   {
+    "src": "/media/arxiv-2612.09138.webp",
+    "w": 960,
+    "h": 720
+   }
+  ],
+  "author": "Syed, Shahram Najam 等",
+  "platform": "arXiv",
+  "href": "https://arxiv.org/abs/2612.09138",
+  "title": "THING: Driving Frozen Vision-Based Robot Policies by Active Touch",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "caption": "论文首图"
+ },
+ "arxiv:2612.09141": {
+  "images": [
+   {
+    "src": "/media/arxiv-2612.09141.webp",
+    "w": 840,
+    "h": 288
+   }
+  ],
+  "author": "Kang, Jingxuan 等",
+  "platform": "arXiv",
+  "href": "https://arxiv.org/abs/2612.09141",
+  "title": "Explicit Contact Fields: Cross-Sensor Tactile Representation without a Shared Latent Space",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "caption": "论文首图"
+ },
+ "arxiv:2612.09925": {
+  "images": [
+   {
+    "src": "/media/arxiv-2612.09925.webp",
+    "w": 660,
+    "h": 213
+   }
+  ],
+  "author": "Kim, Beomjun 等",
+  "platform": "arXiv",
+  "href": "https://arxiv.org/abs/2612.09925",
+  "title": "ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "caption": "论文首图"
+ },
+ "arxiv:2612.10181": {
+  "images": [
+   {
+    "src": "/media/arxiv-2612.10181.webp",
+    "w": 860,
+    "h": 207
+   }
+  ],
+  "author": "He, Haoyang 等",
+  "platform": "arXiv",
+  "href": "https://arxiv.org/abs/2612.10181",
+  "title": "MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "caption": "论文首图"
+ },
+ "arxiv:2612.10550": {
+  "images": [
+   {
+    "src": "/media/arxiv-2612.10550.webp",
+    "w": 857,
+    "h": 333
+   }
+  ],
+  "author": "Zhu, Alvin 等",
+  "platform": "arXiv",
+  "href": "https://arxiv.org/abs/2612.10550",
+  "title": "Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "caption": "论文首图"
+ },
+ "arxiv:2612.10615": {
+  "images": [
+   {
+    "src": "/media/arxiv-2612.10615.webp",
+    "w": 1000,
+    "h": 562
+   }
+  ],
+  "author": "Li, Yihang 等",
+  "platform": "arXiv",
+  "href": "https://arxiv.org/abs/2612.10615",
+  "title": "Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "caption": "论文首图"
+ },
+ "arxiv:2612.11705": {
+  "images": [
+   {
+    "src": "/media/arxiv-2612.11705.webp",
+    "w": 860,
+    "h": 288
+   }
+  ],
+  "author": "Liang, Lifang 等",
+  "platform": "arXiv",
+  "href": "https://arxiv.org/abs/2612.11705",
+  "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "caption": "论文首图"
+ },
+ "x:2129971103086882968": {
+  "images": [
+   {
+    "src": "/media/x-2129971103086882968-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@joshavata",
+  "platform": "X",
+  "href": "https://x.com/joshavata/status/2129971103086882968"
+ },
+ "x:2130003861746368716": {
+  "images": [
+   {
+    "src": "/media/x-2130003861746368716-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   },
+   {
+    "src": "/media/x-2130003861746368716-1.webp",
+    "w": 1000,
+    "h": 422,
+    "video": true
+   }
+  ],
+  "author": "@MPriosin71748",
+  "platform": "X",
+  "href": "https://x.com/MPriosin71748/status/2130003861746368716"
+ },
+ "x:2130105600407453940": {
+  "images": [
+   {
+    "src": "/media/x-2130105600407453940-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@ForrestTheWoods",
+  "platform": "X",
+  "href": "https://x.com/ForrestTheWoods/status/2130105600407453940"
+ },
+ "x:2130242108439101477": {
+  "images": [
+   {
+    "src": "/media/x-2130242108439101477-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@clankrmedia",
+  "platform": "X",
+  "href": "https://x.com/clankrmedia/status/2130242108439101477"
+ },
+ "x:2130271188425339253": {
+  "images": [
+   {
+    "src": "/media/x-2130271188425339253-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": false
+   }
+  ],
+  "author": "@hawk_tyt",
+  "platform": "X",
+  "href": "https://x.com/hawk_tyt/status/2130271188425339253"
+ },
+ "x:2130287895344824377": {
+  "images": [
+   {
+    "src": "/media/x-2130287895344824377-0.webp",
+    "w": 960,
+    "h": 540,
+    "video": true
+   }
+  ],
+  "author": "@LeoKharon",
+  "platform": "X",
+  "href": "https://x.com/LeoKharon/status/2130287895344824377"
+ },
+ "x:2130357460343103862": {
+  "images": [
+   {
+    "src": "/media/x-2130357460343103862-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@NeocambrianAI",
+  "platform": "X",
+  "href": "https://x.com/NeocambrianAI/status/2130357460343103862"
+ },
+ "x:2130376868201476246": {
+  "images": [
+   {
+    "src": "/media/x-2130376868201476246-0.webp",
+    "w": 1000,
+    "h": 667,
+    "video": false
+   },
+   {
+    "src": "/media/x-2130376868201476246-1.webp",
+    "w": 1000,
+    "h": 668,
+    "video": false
+   }
+  ],
+  "author": "@PDChina",
+  "platform": "X",
+  "href": "https://x.com/PDChina/status/2130376868201476246"
+ },
+ "x:2130398174472810638": {
+  "images": [
+   {
+    "src": "/media/x-2130398174472810638-0.webp",
+    "w": 1000,
+    "h": 625,
+    "video": false
+   }
+  ],
+  "author": "@emerged_app",
+  "platform": "X",
+  "href": "https://x.com/emerged_app/status/2130398174472810638"
+ },
+ "x:2130402474205082024": {
+  "images": [
+   {
+    "src": "/media/x-2130402474205082024-0.webp",
+    "w": 1000,
+    "h": 1000,
+    "video": false
+   }
+  ],
+  "author": "@ChrisPirillo",
+  "platform": "X",
+  "href": "https://x.com/ChrisPirillo/status/2130402474205082024"
+ },
+ "x:2130439137341985061": {
+  "images": [
+   {
+    "src": "/media/x-2130439137341985061-0.webp",
+    "w": 1000,
+    "h": 625,
+    "video": false
+   }
+  ],
+  "author": "@Vaquitai08",
+  "platform": "X",
+  "href": "https://x.com/Vaquitai08/status/2130439137341985061"
+ },
+ "xhs:6b17b8da0000000016009a4b": {
+  "images": [
+   {
+    "src": "/media/xhs-6b17b8da0000000016009a4b.webp",
+    "w": 1000,
+    "h": 562
+   }
+  ],
+  "author": "RoboParty Lab",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b17b8da0000000016009a4b?xsec_token=ABm3dSSR8v3cOLirC5nAUcg1ULPSovMHNcFz9kKOYGxu0=&xsec_source=pc_search"
  }
 }
