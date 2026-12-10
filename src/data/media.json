@@ -5163,5 +5163,182 @@
   "author": "RoboParty Lab",
   "platform": "小红书",
   "href": "https://www.xiaohongshu.com/explore/6b17b8da0000000016009a4b?xsec_token=ABm3dSSR8v3cOLirC5nAUcg1ULPSovMHNcFz9kKOYGxu0=&xsec_source=pc_search"
+ },
+ "x:2130724224105111698": {
+  "images": [
+   {
+    "src": "/media/x-2130724224105111698-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@alvinyzhu",
+  "platform": "X",
+  "href": "https://x.com/alvinyzhu/status/2130724224105111698"
+ },
+ "x:2130779608995819567": {
+  "images": [
+   {
+    "src": "/media/x-2130779608995819567-0.webp",
+    "w": 900,
+    "h": 1200,
+    "video": false
+   },
+   {
+    "src": "/media/x-2130779608995819567-1.webp",
+    "w": 900,
+    "h": 1200,
+    "video": false
+   }
+  ],
+  "author": "@yunongliu1",
+  "platform": "X",
+  "href": "https://x.com/yunongliu1/status/2130779608995819567"
+ },
+ "x:2130668969753465301": {
+  "images": [
+   {
+    "src": "/media/x-2130668969753465301-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@JonathanJarvis",
+  "platform": "X",
+  "href": "https://x.com/JonathanJarvis/status/2130668969753465301"
+ },
+ "x:2130562864125812953": {
+  "images": [
+   {
+    "src": "/media/x-2130562864125812953-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@MolinxAI",
+  "platform": "X",
+  "href": "https://x.com/MolinxAI/status/2130562864125812953"
+ },
+ "x:2130781713156731330": {
+  "images": [
+   {
+    "src": "/media/x-2130781713156731330-0.webp",
+    "w": 1000,
+    "h": 562,
+    "video": true
+   }
+  ],
+  "author": "@TexavieInc",
+  "platform": "X",
+  "href": "https://x.com/TexavieInc/status/2130781713156731330"
+ },
+ "x:2130748303386272003": {
+  "images": [
+   {
+    "src": "/media/x-2130748303386272003-0.webp",
+    "w": 864,
+    "h": 864,
+    "video": true
+   }
+  ],
+  "author": "@humanoidpress",
+  "platform": "X",
+  "href": "https://x.com/humanoidpress/status/2130748303386272003"
+ },
+ "x:2130762784992276826": {
+  "images": [
+   {
+    "src": "/media/x-2130762784992276826-0.webp",
+    "w": 720,
+    "h": 720,
+    "video": true
+   }
+  ],
+  "author": "@andresvilarino",
+  "platform": "X",
+  "href": "https://x.com/andresvilarino/status/2130762784992276826"
+ },
+ "arxiv:2612.12760": {
+  "images": [
+   {
+    "src": "/media/arxiv-2612.12760.webp",
+    "w": 784,
+    "h": 942
+   }
+  ],
+  "author": "Yang, Max 等",
+  "platform": "arXiv",
+  "href": "https://arxiv.org/abs/2612.12760",
+  "title": "ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "caption": "论文首图"
+ },
+ "arxiv:2612.12561": {
+  "images": [
+   {
+    "src": "/media/arxiv-2612.12561.webp",
+    "w": 1000,
+    "h": 384
+   }
+  ],
+  "author": "Zhou, Yanan 等",
+  "platform": "arXiv",
+  "href": "https://arxiv.org/abs/2612.12561",
+  "title": "HanToken: Compact Visuomotor Policies for Bimanual Dexterous Imitation",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "caption": "论文首图"
+ },
+ "xhs:6b17d4eb000000000c00e3f2": {
+  "images": [
+   {
+    "src": "/media/xhs-6b17d4eb000000000c00e3f2.webp",
+    "w": 1000,
+    "h": 1779
+   }
+  ],
+  "author": "TS具身智能",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b17d4eb000000000c00e3f2?xsec_token=ABm3dSSR8v3cOLirC5nAUcg5ZiUBVD7YNuxe8WKScsK3U=&xsec_source=pc_search",
+  "note": "视频"
+ },
+ "xhs:6b17d039000000000901b335": {
+  "images": [
+   {
+    "src": "/media/xhs-6b17d039000000000901b335.webp",
+    "w": 1000,
+    "h": 562
+   }
+  ],
+  "author": "淡解",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b17d039000000000901b335?xsec_token=ABm3dSSR8v3cOLirC5nAUcgyw1lSdEsly4uIY9vhDY_A4=&xsec_source=pc_search"
+ },
+ "xhs:6b17c6810000000009014477": {
+  "images": [
+   {
+    "src": "/media/xhs-6b17c6810000000009014477.webp",
+    "w": 1000,
+    "h": 750
+   }
+  ],
+  "author": "章鱼动力 SynapX",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b17c6810000000009014477?xsec_token=ABm3dSSR8v3cOLirC5nAUcg6OtmaFpClqWBk_nuuyoJtI=&xsec_source=pc_search",
+  "note": "视频"
+ },
+ "xhs:6b17cf90000000000c00ff1c": {
+  "images": [
+   {
+    "src": "/media/xhs-6b17cf90000000000c00ff1c.webp",
+    "w": 1000,
+    "h": 1333
+   }
+  ],
+  "author": "搜维尔科技",
+  "platform": "小红书",
+  "href": "https://www.xiaohongshu.com/explore/6b17cf90000000000c00ff1c?xsec_token=ABm3dSSR8v3cOLirC5nAUcgyO6WuNsygvlKoQRdortVJE=&xsec_source=pc_search"
  }
 }
